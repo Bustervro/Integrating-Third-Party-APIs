@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Dog Breed Viewer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>🐶 Dog Breed Viewer</h1>
+
+  <div class="controls">
+    <select id="breedSelect">
+      <option value="">Select a breed</option>
+    </select>
+
+    <button onclick="getDogs()">Show Dogs</button>
+    <button onclick="getRandomDog()">Random Dog</button>
+  </div>
+
+  <p id="status"></p>
+
+  <div id="gallery"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
